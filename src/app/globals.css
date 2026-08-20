@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #08090b;
+  --bg-surface: #0e1116;
+  --bg-card: #12161f;
+  --bg-panel: #161b24;
+  --border-subtle: #202633;
+  --text-primary: #f4f4f5;
+  --text-muted: #8b949e;
+  --color-lime: #a3e635;
+  --color-yellow: #eab308;
+  --color-orange: #f97316;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbars for hacker/terminal aesthetics */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090a0d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #202633;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #353f54;
+}
+
+/* Code and mono styling */
+code, pre, kbd {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+/* Cyber grid background utility */
+.cyber-grid {
+  background-image: 
+    linear-gradient(to right, rgba(163, 230, 53, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(163, 230, 53, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.cyber-grid-dense {
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Neon Text Glows */
+.text-glow-lime {
+  text-shadow: 0 0 15px rgba(163, 230, 53, 0.6), 0 0 30px rgba(163, 230, 53, 0.3);
+}
+
+.text-glow-orange {
+  text-shadow: 0 0 15px rgba(249, 115, 22, 0.6), 0 0 30px rgba(249, 115, 22, 0.3);
+}
+
+/* Cyber platform circle perspective */
+.cyber-platform-rings {
+  background: radial-gradient(circle at 50% 50%, rgba(163, 230, 53, 0.15) 0%, rgba(163, 230, 53, 0.03) 45%, transparent 70%);
+}
